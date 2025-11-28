@@ -1,0 +1,382 @@
+[
+    {
+        "place": "Paris, France",
+        "image_url": "static/images/paris.jpg",
+        "emotions": ["romantic", "happy", "excited"],
+        "budget": "high",
+        "travel_type": "couple",
+        "category": "Overseas",
+        "best_time": "April to June",
+        "description": "The city of love, art, and amazing cuisine. Perfect for romantic moods."
+    },
+    {
+        "place": "Manali, India",
+        "image_url": "static/images/manali.jpg",
+        "emotions": ["peaceful", "relaxed", "adventurous"],
+        "budget": "medium",
+        "travel_type": "friends",
+        "category": "Local",
+        "best_time": "October to March",
+        "description": "Himalayan hill station with snow-capped mountains, rivers, and adventure sports."
+    },
+    {
+        "place": "Bali, Indonesia",
+        "image_url": "static/images/bali.jpg",
+        "emotions": ["romantic", "excited", "happy"],
+        "budget": "medium",
+        "travel_type": "couple",
+        "category": "Overseas",
+        "best_time": "April to October",
+        "description": "Tropical paradise with beaches, rice terraces, and cultural experiences."
+    },
+    {
+        "place": "Venice, Italy",
+        "image_url": "static/images/venice.jpg",
+        "emotions": ["romantic", "peaceful", "happy"],
+        "budget": "high",
+        "travel_type": "couple",
+        "category": "Overseas",
+        "best_time": "April to June",
+        "description": "Romantic canals and historic architecture. Perfect for couples seeking charm."
+    },
+    {
+        "place": "Dubai, UAE",
+        "image_url": "static/images/dubai.jpg",
+        "emotions": ["luxurious", "excited", "happy"],
+        "budget": "high",
+        "travel_type": "family",
+        "category": "Overseas",
+        "best_time": "November to March",
+        "description": "Modern city with luxury shopping, beaches, and extravagant experiences."
+    },
+    {
+        "place": "Kerala, India",
+        "image_url": "static/images/kerala.jpg",
+        "emotions": ["peaceful", "relaxed", "romantic"],
+        "budget": "medium",
+        "travel_type": "family",
+        "category": "Local",
+        "best_time": "September to March",
+        "description": "Backwaters, serene landscapes, and Ayurvedic retreats for relaxation."
+    },
+    {
+        "place": "Goa, India",
+        "image_url": "static/images/goa.jpg",
+        "emotions": ["party", "happy", "excited"],
+        "budget": "medium",
+        "travel_type": "friends",
+        "category": "Local",
+        "best_time": "November to February",
+        "description": "Beaches, nightlife, and vibrant festivals. Perfect for energetic moods."
+    },
+    {
+        "place": "Tokyo, Japan",
+        "image_url": "static/images/tokyo.jpg",
+        "emotions": ["curious", "excited", "happy"],
+        "budget": "high",
+        "travel_type": "friends",
+        "category": "Overseas",
+        "best_time": "March to May",
+        "description": "Dynamic city blending tradition and modernity. Ideal for curious travelers."
+    },
+    {
+        "place": "Jaipur, India",
+        "image_url": "static/images/jaipur.jpg",
+        "emotions": ["cultural", "peaceful", "happy"],
+        "budget": "medium",
+        "travel_type": "family",
+        "category": "Local",
+        "best_time": "October to March",
+        "description": "Royal palaces, vibrant bazaars, and rich heritage in the Pink City."
+    },
+    {
+        "place": "Shimla, India",
+        "image_url": "static/images/shimla.jpg",
+        "emotions": ["peaceful", "relaxed", "adventurous"],
+        "budget": "medium",
+        "travel_type": "couple",
+        "category": "Local",
+        "best_time": "March to June",
+        "description": "Hills, snow, and colonial charm. Perfect for couples and adventurers."
+    },
+    {
+        "place": "Leh Ladakh, India",
+        "image_url": "static/images/ladakh.jpg",
+        "emotions": ["adventurous", "thrilled", "peaceful"],
+        "budget": "medium",
+        "travel_type": "friends",
+        "category": "Local",
+        "best_time": "June to September",
+        "description": "High-altitude landscapes, adventure sports, and serene monasteries."
+    },
+    {
+        "place": "Kashmir, India",
+        "image_url": "static/images/kashmir.jpg",
+        "emotions": ["romantic", "peaceful", "relaxed"],
+        "budget": "medium",
+        "travel_type": "couple",
+        "category": "Local",
+        "best_time": "April to October",
+        "description": "Beautiful valleys and houseboats. Ideal for romantic getaways."
+    },
+    {
+        "place": "Andaman Islands, India",
+        "image_url": "static/images/andaman.jpg",
+        "emotions": ["peaceful", "happy", "romantic"],
+        "budget": "medium",
+        "travel_type": "couple",
+        "category": "Local",
+        "best_time": "November to May",
+        "description": "Pristine beaches and underwater adventures. Perfect for relaxed moods."
+    },
+    {
+        "place": "Ooty, India",
+        "image_url": "static/images/ooty.jpg",
+        "emotions": ["peaceful", "relaxed", "happy"],
+        "budget": "low",
+        "travel_type": "family",
+        "category": "Local",
+        "best_time": "March to June",
+        "description": "Tea gardens and serene hills. Great for a calm family holiday."
+    },
+    {
+        "place": "Mysore, India",
+        "image_url": "static/images/mysore.jpg",
+        "emotions": ["cultural", "peaceful", "happy"],
+        "budget": "low",
+        "travel_type": "family",
+        "category": "Local",
+        "best_time": "October to March",
+        "description": "Palaces, gardens, and heritage experiences. Perfect for family trips."
+    },
+    {
+        "place": "Singapore",
+        "image_url": "static/images/singapore.jpg",
+        "emotions": ["excited", "happy", "luxurious"],
+        "budget": "high",
+        "travel_type": "family",
+        "category": "Overseas",
+        "best_time": "February to April",
+        "description": "Modern city-state with attractions, gardens, and entertainment."
+    },
+    {
+        "place": "Bangkok, Thailand",
+        "image_url": "static/images/bangkok.jpg",
+        "emotions": ["party", "excited", "happy"],
+        "budget": "medium",
+        "travel_type": "friends",
+        "category": "Overseas",
+        "best_time": "November to February",
+        "description": "Bustling city with nightlife, temples, and markets for energetic travelers."
+    },
+    {
+        "place": "New York, USA",
+        "image_url": "static/images/newyork.jpg",
+        "emotions": ["excited", "curious", "happy"],
+        "budget": "high",
+        "travel_type": "friends",
+        "category": "Overseas",
+        "best_time": "April to June",
+        "description": "The city that never sleeps! Perfect for curious and adventurous moods."
+    },
+    {
+        "place": "London, UK",
+        "image_url": "static/images/london.jpg",
+        "emotions": ["curious", "romantic", "happy"],
+        "budget": "high",
+        "travel_type": "couple",
+        "category": "Overseas",
+        "best_time": "April to June",
+        "description": "Historic landmarks, parks, and vibrant culture. Ideal for couples and explorers."
+    },
+    {
+        "place": "Barcelona, Spain",
+        "image_url": "static/images/barcelona.jpg",
+        "emotions": ["excited", "happy", "curious"],
+        "budget": "high",
+        "travel_type": "friends",
+        "category": "Overseas",
+        "best_time": "May to September",
+        "description": "Architectural wonders, beaches, and lively culture. Perfect for friends."
+    },
+    {
+        "place": "Sydney, Australia",
+        "image_url": "static/images/sydney.jpg",
+        "emotions": ["happy", "excited", "peaceful"],
+        "budget": "high",
+        "travel_type": "family",
+        "category": "Overseas",
+        "best_time": "September to November",
+        "description": "Beaches, opera house, and iconic sights. Great for family fun."
+    },
+    {
+        "place": "Cappadocia, Turkey",
+        "image_url": "static/images/cappadocia.jpg",
+        "emotions": ["romantic", "curious", "peaceful"],
+        "budget": "medium",
+        "travel_type": "couple",
+        "category": "Overseas",
+        "best_time": "April to June",
+        "description": "Famous for hot air balloons and unique rock formations."
+    },
+    {
+        "place": "Santorini, Greece",
+        "image_url": "static/images/santorini.jpg",
+        "emotions": ["romantic", "happy", "peaceful"],
+        "budget": "high",
+        "travel_type": "couple",
+        "category": "Overseas",
+        "best_time": "May to September",
+        "description": "Whitewashed buildings and stunning sunsets. Ideal for couples."
+    },
+    {
+        "place": "Maldive Islands",
+        "image_url": "static/images/maldives.jpg",
+        "emotions": ["romantic", "peaceful", "happy"],
+        "budget": "high",
+        "travel_type": "couple",
+        "category": "Overseas",
+        "best_time": "November to April",
+        "description": "Private beaches and crystal-clear waters for romantic escapes."
+    },
+    {
+        "place": "Seoul, South Korea",
+        "image_url": "static/images/seoul.jpg",
+        "emotions": ["curious", "happy", "excited"],
+        "budget": "high",
+        "travel_type": "friends",
+        "category": "Overseas",
+        "best_time": "March to May",
+        "description": "K-pop, palaces, and street food. Perfect for curious travelers."
+    },
+    {
+        "place": "Himachal Pradesh, India",
+        "image_url": "static/images/himachal.jpg",
+        "emotions": ["peaceful", "adventurous", "relaxed"],
+        "budget": "low",
+        "travel_type": "friends",
+        "category": "Local",
+        "best_time": "March to June",
+        "description": "Hill stations, trekking, and scenic landscapes."
+    },
+    {
+        "place": "Swiss Alps, Switzerland",
+        "image_url": "static/images/swiss.jpg",
+        "emotions": ["adventurous", "peaceful", "awe"],
+        "budget": "high",
+        "travel_type": "solo",
+        "category": "Overseas",
+        "best_time": "June to September",
+        "description": "Majestic mountains, skiing, and awe-inspiring views."
+    },
+    {
+        "place": "Bora Bora, French Polynesia",
+        "image_url": "static/images/borabora.jpg",
+        "emotions": ["romantic", "luxurious", "relaxed"],
+        "budget": "high",
+        "travel_type": "solo",
+        "category": "Overseas",
+        "best_time": "May to October",
+        "description": "Luxury resorts, turquoise lagoons, and a perfect solo escape."
+    },
+    {
+        "place": "Cairo, Egypt",
+        "image_url": "static/images/cairo.jpg",
+        "emotions": ["historical", "curious", "excited"],
+        "budget": "medium",
+        "travel_type": "friends",
+        "category": "Overseas",
+        "best_time": "October to April",
+        "description": "Pyramids, museums, and rich history. Ideal for history lovers."
+    },
+    {
+        "place": "Machu Picchu, Peru",
+        "image_url": "static/images/machu.jpg",
+        "emotions": ["awe", "adventurous", "curious"],
+        "budget": "high",
+        "travel_type": "couple",
+        "category": "Overseas",
+        "best_time": "April to October",
+        "description": "Ancient Inca city in the clouds. Perfect for adventurers and history buffs."
+    },
+    {
+        "place": "Rishikesh, India",
+        "image_url": "static/images/rishikesh.jpg",
+        "emotions": ["sad", "peaceful", "feeling down"],
+        "budget": "low",
+        "travel_type": "solo",
+        "category": "Local",
+        "best_time": "September to November",
+        "description": "Spiritual retreat by the Ganges. Ideal for calming a down or sad mood."
+    },
+    {
+        "place": "Varanasi, India",
+        "image_url": "static/images/varanasi.jpg",
+        "emotions": ["depressed", "spiritual", "feeling bad"],
+        "budget": "medium",
+        "travel_type": "solo",
+        "category": "Local",
+        "best_time": "October to March",
+        "description": "Ancient city by the Ganges with spiritual vibes to lift heavy hearts."
+    },
+    {
+        "place": "Kyoto, Japan",
+        "image_url": "static/images/kyoto.jpg",
+        "emotions": ["sad", "peaceful", "feeling down"],
+        "budget": "medium",
+        "travel_type": "solo",
+        "category": "Overseas",
+        "best_time": "March to May",
+        "description": "Historic temples, cherry blossoms, and serene gardens perfect for reflection."
+    },
+    {
+        "place": "Tulum, Mexico",
+        "image_url": "static/images/tulum.jpg",
+        "emotions": ["depressed", "relaxed", "feeling bad"],
+        "budget": "high",
+        "travel_type": "solo",
+        "category": "Overseas",
+        "best_time": "December to April",
+        "description": "Beachfront ruins and calm vibes to help you unwind and feel better."
+    },
+    {
+        "place": "Lisbon, Portugal",
+        "image_url": "static/images/lisbon.jpg",
+        "emotions": ["sad", "curious", "feeling down"],
+        "budget": "medium",
+        "travel_type": "friends",
+        "category": "Overseas",
+        "best_time": "May to September",
+        "description": "Historic streets, scenic views, and a cheerful city to lift your mood."
+    },
+    {
+        "place": "Salzburg, Austria",
+        "image_url": "static/images/salzburg.jpg",
+        "emotions": ["depressed", "awe", "feeling bad"],
+        "budget": "high",
+        "travel_type": "couple",
+        "category": "Overseas",
+        "best_time": "May to September",
+        "description": "Baroque architecture and mountain views, ideal for awe and emotional refresh."
+    },
+    {
+        "place": "Darjeeling, India",
+        "image_url": "static/images/darjeeling.jpg",
+        "emotions": ["sad", "peaceful", "feeling down"],
+        "budget": "low",
+        "travel_type": "couple",
+        "category": "Local",
+        "best_time": "March to June",
+        "description": "Tea gardens, hills, and peaceful ambiance to uplift your spirits."
+    },
+    {
+        "place": "Coorg, India",
+        "image_url": "static/images/coorg.jpg",
+        "emotions": ["depressed", "relaxed", "feeling bad"],
+        "budget": "medium",
+        "travel_type": "family",
+        "category": "Local",
+        "best_time": "September to March",
+        "description": "Coffee plantations, forests, and calm vibes for a comforting getaway."
+    }
+]

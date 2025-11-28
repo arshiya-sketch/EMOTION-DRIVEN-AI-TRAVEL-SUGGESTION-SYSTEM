@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MoodTrip – Find Your Dream Destination</title>
+
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Custom Font -->
+  <style>
+    @font-face {
+      font-family: 'Magnific Caos';
+      src: url("{{ url_for('static', filename='fonts/magnific.ttf') }}") format("truetype");
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1 class="animated-header">
+      <span class="icon">☀️</span>
+      <span class="icon">✈️</span>
+      <span class="text">MoodTrip</span>
+      <span class="icon">🌊</span>
+      <span class="icon">🌴</span>
+      <span class="icon">🏖️</span>
+    </h1>
+    <p>Discover destinations that match your vibe!</p>
+  </header>
+
+  <!-- Form -->
+  <form method="POST" action="/">
+    <label>How are you feeling today?</label>
+    <input type="text" name="emotion" placeholder="I feel excited and adventurous" required>
+    <small>Examples: I feel relaxed, I want adventure, I want a romantic getaway</small>
+
+    <label>Budget</label>
+    <select name="budget">
+      {% for b in budgets %}
+        <option value="{{ b }}">{{ b.capitalize() }}</option>
+      {% endfor %}
+    </select>
+
+    <label>Travel Type</label>
+    <select name="travel_type">
+      {% for t in travel_types %}
+        <option value="{{ t }}">{{ t.capitalize() }}</option>
+      {% endfor %}
+    </select>
+
+    <label>Destination Type</label>
+    <select name="destination_type">
+      {% for c in categories %}
+        <option value="{{ c }}">{{ c.capitalize() }}</option>
+      {% endfor %}
+    </select>
+
+    <button type="submit">Find Destination</button>
+  </form>
+
+  <!-- Cards Section -->
+  <section class="cards">
+    {% if recommendations %}
+      {% for dest in recommendations %}
+        <div class="card">
+          <div class="card-inner">
+            <!-- Front Side -->
+            <div class="card-front">
+              <img src="{{ dest.image_url }}" alt="{{ dest.place }}">
+              <h2>{{ dest.place }}</h2>
+            </div>
+
+            <!-- Back Side -->
+            <div class="card-back">
+              <h3>{{ dest.place }}</h3>
+              <p><strong>Vibe:</strong> {{ ", ".join(dest.emotions) }}</p>
+              <p>{{ dest.description }} This destination is perfect if you feel like this!</p>
+              <p><strong>Best Time to Visit:</strong> {{ dest.best_time }}</p>
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    {% endif %}
+  </section>
+
+  <!-- JS -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
